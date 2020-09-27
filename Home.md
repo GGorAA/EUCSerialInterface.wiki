@@ -1,1 +1,3 @@
-Welcome to the EUCSerialInterface wiki!
+# Welcome to the EUCSerialInterface wiki
+
+Visit Getting Started page to start.
