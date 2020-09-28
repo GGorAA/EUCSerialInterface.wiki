@@ -123,7 +123,7 @@ if (dataIsNew) {
 ```
 This snippet will just output every variable to the Serial port of the PC.
 
-That's all! More info at [API Documentation]().
+That's all! More info at [API Documentation](https://github.com/GGorAA/EUCSerialInterface/wiki/API-Documentation).
 
 ## Hardware
 
@@ -162,4 +162,4 @@ Serial.begin(115200);
 ```
 This is the baudrate setting for every unicycle.
 
-That's all! For more info see [API Documentation]().
+That's all! For more info see [API Documentation](https://github.com/GGorAA/EUCSerialInterface/wiki/API-Documentation).
