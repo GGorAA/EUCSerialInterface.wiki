@@ -40,3 +40,6 @@ And create your EUC object:
 VeteranSherman unicycle(Serial, Serial);
 ```
 
+Let's break this down in pieces and explain every part.
+
+`VeteranSherman` means that you will us Veteran Sherman as your unicycle model. You can change it to your model. See [EUC Models]() to learn more.
