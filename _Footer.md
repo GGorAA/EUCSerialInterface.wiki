@@ -1,1 +1,1 @@
-Just a footer
+# EUCSerialInterface wiki (c) GGorAA
