@@ -1,1 +1,1 @@
-# EUCSerialInterface wiki (c) GGorAA
+EUCSerialInterface wiki (c) GGorAA
