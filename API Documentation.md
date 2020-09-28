@@ -6,6 +6,9 @@ During development changes may occur.
 ```cpp
 .tick(); // Explained in Getting Started page
 .setCallback(); // Sets callback
+```
+**Note: the callback function needs to have those paramns: `float voltage, float speed, float tempMileage, float current, float temperature, float mileage, bool dataIsNew`. Names of variables can vay, but the arangement needs to be like this**
+```cpp
 .setRideRigidity(); // Sets ride rigidity. Ardguments may vary depending on a unicycle model
 .calibrateAlignment(); // Calibrates alignment
 .setAlarms(); // Sets alarms, like beeping on certain speed
