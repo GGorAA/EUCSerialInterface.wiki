@@ -1,6 +1,6 @@
 In this quide i will tell how to install EUCSerialInterface, and start working with it. 
 
-# Install 
+# Installation
 
 There are two options how to install EUCSerialInterface.
 
@@ -15,3 +15,15 @@ You can install EUCSerialInterface through Arduino Library Manager. It is easy:
 - Click `Install`
 
 Done! You have installed this library using Arduino Library Manager!
+
+## Manual install
+
+To install EUCSerialInterface manually, you need to do this:
+
+- To go [Releases](https://github.com/GGorAA/EUCSerialInterface/releases) page on this repo
+- Download the [latest](https://github.com/GGorAA/EUCSerialInterface/releases/tag/1.0.0-alpha1) release by clicking on release asset
+- Go to `Arduino IDE -> Sketch -> Include Library -> Add .ZIP Library`
+- Select downloaded release
+- Click `Install`
+
+Done! Library is installed :D
