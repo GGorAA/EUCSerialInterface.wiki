@@ -27,3 +27,16 @@ To install EUCSerialInterface manually, you need to do this:
 - Click `Install`
 
 Done! Library is installed :D
+
+# Start
+
+To start, first include the library:
+```cpp
+#include "EUCSerialInterface.h"
+```
+
+And create your EUC object:
+```cpp
+VeteranSherman unicycle(Serial, Serial);
+```
+
