@@ -30,6 +30,38 @@ Done! Library is installed :D
 
 # Start
 
+There are two options of communicating with an EUC, Bluetooth and physical wiring to serial pins of the controller.
+
+## Bluetooth
+
+This is the snippet we will investigate now:
+```cpp
+#include "EUCSerialInterface.h"
+
+VeteranSherman unicycle(Serial, Serial);
+
+void setup {
+    Serial.begin(115200);
+    unicycle.setCallback(dataCallback);
+}
+
+void loop {
+    unicycle.tick();
+}
+
+void dataCallback(float voltage, float speed, float tempMileage, float current, float temperature, float mileage, bool dataIsNew) {
+    if (dataIsNew) { // new data received
+    Serial.print("Voltage: ");       Serial.print(voltage);      Serial.println("V");
+    Serial.print("Current: ");       Serial.print(current);      Serial.println("A");
+    Serial.print("Speed: ");         Serial.print(speed);        Serial.println("km/h");
+    Serial.print("Total mileage: "); Serial.print(mileage,3);      Serial.println("km");
+    Serial.print("Temp mileage: ");  Serial.print(tempMileage,3);  Serial.println("km");
+    Serial.print("Temperature: ");   Serial.print(temperature);  Serial.println(" deg Celsius");
+    Serial.println("");
+    Serial.println("");
+  }
+}
+```
 To start, first include the library:
 ```cpp
 #include "EUCSerialInterface.h"
@@ -43,3 +75,5 @@ VeteranSherman unicycle(Serial, Serial);
 Let's break this down in pieces and explain every part.
 
 `VeteranSherman` means that you will us Veteran Sherman as your unicycle model. You can change it to your model. See [EUC Models](https://github.com/GGorAA/EUCSerialInterface/wiki/EUC-Models-Support-List) to learn more.
+
+Ans 
