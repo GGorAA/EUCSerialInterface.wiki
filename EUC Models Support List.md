@@ -14,4 +14,5 @@ This the list of every model supported by EUCSerialInterface.
 | GotWay | MSuper X | No | Yes | No |
 | GotWay | MSuper Pro | No | Yes | No |
 | GotWay | Monster V3 | No | Yes | No |
-| GotWay | Tesla | No | Yes | No | No |
+| GotWay | Tesla | No | Yes | No |
+| GotWay | Nikola | No | Yes | No |
